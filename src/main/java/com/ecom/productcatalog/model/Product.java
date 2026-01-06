@@ -1,3 +1,12 @@
+/*
+    Product Entity: defines the schema of the product entity
+
+    id - Long
+    name - string
+    description - string
+    imageurl - string
+    price - double
+ */
 package com.ecom.productcatalog.model;
 
 import jakarta.annotation.Generated;

@@ -1,3 +1,4 @@
+						/*	MAIN APPLICATION STARTING POINT	 */
 package com.ecom.productcatalog;
 
 import org.springframework.boot.SpringApplication;

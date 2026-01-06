@@ -1,3 +1,9 @@
+/*
+    Category Entity: defines the schema of the category entity
+
+    id - Long
+    name - string
+ */
 package com.ecom.productcatalog.model;
 
 import java.util.Set;

@@ -1,3 +1,6 @@
+/*
+    Category Service: connects the Category api endpoints to the database
+ */
 package com.ecom.productcatalog.service;
 
 import java.util.List;

@@ -1,3 +1,8 @@
+/*
+    
+    Category Controller packet: handles all the api endpoints of the Category side.
+    Connects the api endpoints to the database through service layer.
+ */
 package com.ecom.productcatalog.controller;
 
 import java.util.List;

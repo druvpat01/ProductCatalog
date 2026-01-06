@@ -1,3 +1,6 @@
+/*
+    Controller Repository: package connects to the Database for Category related queries
+ */
 package com.ecom.productcatalog.repository;
 
 import com.ecom.productcatalog.model.Category;
