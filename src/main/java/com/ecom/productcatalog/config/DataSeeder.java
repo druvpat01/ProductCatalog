@@ -20,7 +20,7 @@ import com.ecom.productcatalog.repository.ProductRepository;
 
 @Component
 public class DataSeeder implements CommandLineRunner {
-
+    // Command line runner helps us run a task when the springboot application runs
     private final ProductRepository productRepository;
     private final CategoryRepository categoryRepository;
 
@@ -29,7 +29,7 @@ public class DataSeeder implements CommandLineRunner {
         this.categoryRepository = categoryRepository;
     }    
 
-    // this method upon running the program
+    // this method runs upon the springboot application runs
     @Override
     public void run(String... args) throws Exception{
 
